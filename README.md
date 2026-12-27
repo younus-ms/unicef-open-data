@@ -1,4 +1,7 @@
 # أطفال مصر والعالم — Egypt's children and the world
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليل ومحاكاة من بيانات يونيسف — ملف HTML واحد يعمل بدون إنترنت
 
 ---
