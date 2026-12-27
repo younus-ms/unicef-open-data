@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل تراجع موت الأطفال؟ وهل وصل التطعيم إلى الجميع؟
+**Questions it answers:** Did child mortality fall, and did immunisation reach everyone?
+
 ### تطبيق تحليل ومحاكاة من بيانات يونيسف — ملف HTML واحد يعمل بدون إنترنت
 
 ---
