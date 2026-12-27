@@ -1,0 +1,2012 @@
+{
+ "summary": {
+  "checked": 203,
+  "matched": 203,
+  "failed": 0,
+  "visible_cards": [
+   {
+    "code": "CME_MRY0T4",
+    "year": 2024,
+    "expected_text": "22.4",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "CME_MRM0",
+    "year": 2024,
+    "expected_text": "13.9",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "MNCH_MMR",
+    "year": 2023,
+    "expected_text": "17.0",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "NT_ANT_HAZ_NE2_MOD",
+    "year": 2024,
+    "expected_text": "12.9",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "IM_DTP3",
+    "year": 2025,
+    "expected_text": "98",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "MNCH_ANC4",
+    "year": 2021,
+    "expected_text": "89.9",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "WS_PPL_S-ALB",
+    "year": 2024,
+    "expected_text": "97.1",
+    "found_in_visible_card": true
+   },
+   {
+    "code": "DM_POP_U18",
+    "year": 2023,
+    "expected_text": "43.6",
+    "found_in_visible_card": true
+   }
+  ],
+  "app": "UNICEF-Children.html",
+  "generated_utc": "2026-12-26T21:37:00Z",
+  "method": "recomputed from raw/*.csv with independent code; compared with the app's own printed figures in headless Chrome"
+ },
+ "rows": [
+  {
+   "code": "CME_MRY0T4",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 22.373831,
+   "app": 22.3738,
+   "recomputed_text": "22.4",
+   "app_text": "22.4",
+   "match": true
+  },
+  {
+   "code": "CME_MRY0T4",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 5.957907,
+   "app": 5.9579,
+   "recomputed_text": "6.0",
+   "app_text": "6.0",
+   "match": true
+  },
+  {
+   "code": "CME_MRY0T4",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 15.731503,
+   "app": 15.7315,
+   "recomputed_text": "15.7",
+   "app_text": "15.7",
+   "match": true
+  },
+  {
+   "code": "CME_MRY0T4",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 12.939109,
+   "app": 12.9391,
+   "recomputed_text": "12.9",
+   "app_text": "12.9",
+   "match": true
+  },
+  {
+   "code": "CME_MRY0T4",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 9.606972,
+   "app": 9.607,
+   "recomputed_text": "9.6",
+   "app_text": "9.6",
+   "match": true
+  },
+  {
+   "code": "CME_MRY0T4",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 35.064691,
+   "app": 35.0647,
+   "recomputed_text": "35.1",
+   "app_text": "35.1",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 13.858785,
+   "app": 13.8588,
+   "recomputed_text": "13.9",
+   "app_text": "13.9",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 2.863535,
+   "app": 2.8635,
+   "recomputed_text": "2.9",
+   "app_text": "2.9",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 9.642494,
+   "app": 9.6425,
+   "recomputed_text": "9.6",
+   "app_text": "9.6",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 7.413763,
+   "app": 7.4138,
+   "recomputed_text": "7.4",
+   "app_text": "7.4",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 4.630518,
+   "app": 4.6305,
+   "recomputed_text": "4.6",
+   "app_text": "4.6",
+   "match": true
+  },
+  {
+   "code": "CME_MRM0",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 12.440444,
+   "app": 12.4404,
+   "recomputed_text": "12.4",
+   "app_text": "12.4",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 8.42806,
+   "app": 8.4281,
+   "recomputed_text": "8.4",
+   "app_text": "8.4",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 4.033082,
+   "app": 4.0331,
+   "recomputed_text": "4.0",
+   "app_text": "4.0",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 12.282571,
+   "app": 12.2826,
+   "recomputed_text": "12.3",
+   "app_text": "12.3",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 7.227016,
+   "app": 7.227,
+   "recomputed_text": "7.2",
+   "app_text": "7.2",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 4.397272,
+   "app": 4.3973,
+   "recomputed_text": "4.4",
+   "app_text": "4.4",
+   "match": true
+  },
+  {
+   "code": "CME_SBR",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 18.718185,
+   "app": 18.7182,
+   "recomputed_text": "18.7",
+   "app_text": "18.7",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 16.95,
+   "app": 16.95,
+   "recomputed_text": "17.0",
+   "app_text": "17.0",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 7.36,
+   "app": 7.36,
+   "recomputed_text": "7.4",
+   "app_text": "7.4",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 69.77,
+   "app": 69.77,
+   "recomputed_text": "69.8",
+   "app_text": "69.8",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 30.78,
+   "app": 30.78,
+   "recomputed_text": "30.8",
+   "app_text": "30.8",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 14.63,
+   "app": 14.63,
+   "recomputed_text": "14.6",
+   "app_text": "14.6",
+   "match": true
+  },
+  {
+   "code": "MNCH_MMR",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 117.57,
+   "app": 117.57,
+   "recomputed_text": "117.6",
+   "app_text": "117.6",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 97.1,
+   "app": 97.1,
+   "recomputed_text": "97.1",
+   "app_text": "97.1",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 99.6,
+   "app": 99.6,
+   "recomputed_text": "99.6",
+   "app_text": "99.6",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "MAR",
+   "year": 2018,
+   "recomputed": 86.6,
+   "app": 86.6,
+   "recomputed_text": "86.6",
+   "app_text": "86.6",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 99.9,
+   "app": 99.9,
+   "recomputed_text": "99.9",
+   "app_text": "99.9",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "TUR",
+   "year": 2019,
+   "recomputed": 97.0,
+   "app": 97,
+   "recomputed_text": "97.0",
+   "app_text": "97.0",
+   "match": true
+  },
+  {
+   "code": "MNCH_SAB",
+   "country": "ZAF",
+   "year": 2016,
+   "recomputed": 96.7,
+   "app": 96.7,
+   "recomputed_text": "96.7",
+   "app_text": "96.7",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 89.9,
+   "app": 89.9,
+   "recomputed_text": "89.9",
+   "app_text": "89.9",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "SAU",
+   "year": 2019,
+   "recomputed": 79.7,
+   "app": 79.7,
+   "recomputed_text": "79.7",
+   "app_text": "79.7",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "MAR",
+   "year": 2018,
+   "recomputed": 53.5,
+   "app": 53.5,
+   "recomputed_text": "53.5",
+   "app_text": "53.5",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 93.1,
+   "app": 93.1,
+   "recomputed_text": "93.1",
+   "app_text": "93.1",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 89.7,
+   "app": 89.7,
+   "recomputed_text": "89.7",
+   "app_text": "89.7",
+   "match": true
+  },
+  {
+   "code": "MNCH_ANC4",
+   "country": "ZAF",
+   "year": 2016,
+   "recomputed": 75.5,
+   "app": 75.5,
+   "recomputed_text": "75.5",
+   "app_text": "75.5",
+   "match": true
+  },
+  {
+   "code": "MNCH_CSEC",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 72.2,
+   "app": 72.2,
+   "recomputed_text": "72.2",
+   "app_text": "72.2",
+   "match": true
+  },
+  {
+   "code": "MNCH_CSEC",
+   "country": "MAR",
+   "year": 2018,
+   "recomputed": 21.2,
+   "app": 21.2,
+   "recomputed_text": "21.2",
+   "app_text": "21.2",
+   "match": true
+  },
+  {
+   "code": "MNCH_CSEC",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 42.8,
+   "app": 42.8,
+   "recomputed_text": "42.8",
+   "app_text": "42.8",
+   "match": true
+  },
+  {
+   "code": "MNCH_CSEC",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 51.5,
+   "app": 51.5,
+   "recomputed_text": "51.5",
+   "app_text": "51.5",
+   "match": true
+  },
+  {
+   "code": "MNCH_CSEC",
+   "country": "ZAF",
+   "year": 2016,
+   "recomputed": 26.2,
+   "app": 26.2,
+   "recomputed_text": "26.2",
+   "app_text": "26.2",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 76.0,
+   "app": 76,
+   "recomputed_text": "76",
+   "app_text": "76",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 72.0,
+   "app": 72,
+   "recomputed_text": "72",
+   "app_text": "72",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 73.0,
+   "app": 73,
+   "recomputed_text": "73",
+   "app_text": "73",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 71.0,
+   "app": 71,
+   "recomputed_text": "71",
+   "app_text": "71",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 72.0,
+   "app": 72,
+   "recomputed_text": "72",
+   "app_text": "72",
+   "match": true
+  },
+  {
+   "code": "MNCH_UHC_RMNCH",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 76.0,
+   "app": 76,
+   "recomputed_text": "76",
+   "app_text": "76",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 12.9438,
+   "app": 12.9438,
+   "recomputed_text": "12.9",
+   "app_text": "12.9",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 11.1447,
+   "app": 11.1447,
+   "recomputed_text": "11.1",
+   "app_text": "11.1",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 13.6869,
+   "app": 13.6869,
+   "recomputed_text": "13.7",
+   "app_text": "13.7",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 7.6614,
+   "app": 7.6614,
+   "recomputed_text": "7.7",
+   "app_text": "7.7",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 5.5059,
+   "app": 5.5059,
+   "recomputed_text": "5.5",
+   "app_text": "5.5",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_HAZ_NE2_MOD",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 24.3791,
+   "app": 24.3791,
+   "recomputed_text": "24.4",
+   "app_text": "24.4",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 3.347,
+   "app": 3.347,
+   "recomputed_text": "3.3",
+   "app_text": "3.3",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "SAU",
+   "year": 2020,
+   "recomputed": 3.9,
+   "app": 3.9,
+   "recomputed_text": "3.9",
+   "app_text": "3.9",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "MAR",
+   "year": 2019,
+   "recomputed": 2.4,
+   "app": 2.4,
+   "recomputed_text": "2.4",
+   "app_text": "2.4",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 2.2505,
+   "app": 2.2505,
+   "recomputed_text": "2.3",
+   "app_text": "2.3",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 1.6732,
+   "app": 1.6732,
+   "recomputed_text": "1.7",
+   "app_text": "1.7",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_NE2",
+   "country": "ZAF",
+   "year": 2017,
+   "recomputed": 3.6,
+   "app": 3.6,
+   "recomputed_text": "3.6",
+   "app_text": "3.6",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 11.2227,
+   "app": 11.2227,
+   "recomputed_text": "11.2",
+   "app_text": "11.2",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 8.4482,
+   "app": 8.4482,
+   "recomputed_text": "8.4",
+   "app_text": "8.4",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 11.1755,
+   "app": 11.1755,
+   "recomputed_text": "11.2",
+   "app_text": "11.2",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 10.6022,
+   "app": 10.6022,
+   "recomputed_text": "10.6",
+   "app_text": "10.6",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 7.7012,
+   "app": 7.7012,
+   "recomputed_text": "7.7",
+   "app_text": "7.7",
+   "match": true
+  },
+  {
+   "code": "NT_ANT_WHZ_PO2_MOD",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 12.8154,
+   "app": 12.8154,
+   "recomputed_text": "12.8",
+   "app_text": "12.8",
+   "match": true
+  },
+  {
+   "code": "NT_BF_EXBF",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 40.2,
+   "app": 40.2,
+   "recomputed_text": "40.2",
+   "app_text": "40.2",
+   "match": true
+  },
+  {
+   "code": "NT_BF_EXBF",
+   "country": "MAR",
+   "year": 2017,
+   "recomputed": 35.0,
+   "app": 35,
+   "recomputed_text": "35.0",
+   "app_text": "35.0",
+   "match": true
+  },
+  {
+   "code": "NT_BF_EXBF",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 23.9101,
+   "app": 23.9101,
+   "recomputed_text": "23.9",
+   "app_text": "23.9",
+   "match": true
+  },
+  {
+   "code": "NT_BF_EXBF",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 40.7,
+   "app": 40.7,
+   "recomputed_text": "40.7",
+   "app_text": "40.7",
+   "match": true
+  },
+  {
+   "code": "NT_BF_EXBF",
+   "country": "ZAF",
+   "year": 2016,
+   "recomputed": 31.6147,
+   "app": 31.6147,
+   "recomputed_text": "31.6",
+   "app_text": "31.6",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 32.7,
+   "app": 32.7,
+   "recomputed_text": "32.7",
+   "app_text": "32.7",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 17.6,
+   "app": 17.6,
+   "recomputed_text": "17.6",
+   "app_text": "17.6",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 29.5,
+   "app": 29.5,
+   "recomputed_text": "29.5",
+   "app_text": "29.5",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 33.0,
+   "app": 33,
+   "recomputed_text": "33.0",
+   "app_text": "33.0",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 29.3,
+   "app": 29.3,
+   "recomputed_text": "29.3",
+   "app_text": "29.3",
+   "match": true
+  },
+  {
+   "code": "NT_ANE_WOM_15_49_MOD",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 31.2,
+   "app": 31.2,
+   "recomputed_text": "31.2",
+   "app_text": "31.2",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "EGY",
+   "year": 2025,
+   "recomputed": 98.0,
+   "app": 98,
+   "recomputed_text": "98",
+   "app_text": "98",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "SAU",
+   "year": 2025,
+   "recomputed": 98.0,
+   "app": 98,
+   "recomputed_text": "98",
+   "app_text": "98",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "MAR",
+   "year": 2025,
+   "recomputed": 96.0,
+   "app": 96,
+   "recomputed_text": "96",
+   "app_text": "96",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "JOR",
+   "year": 2025,
+   "recomputed": 95.0,
+   "app": 95,
+   "recomputed_text": "95",
+   "app_text": "95",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "TUR",
+   "year": 2025,
+   "recomputed": 94.0,
+   "app": 94,
+   "recomputed_text": "94",
+   "app_text": "94",
+   "match": true
+  },
+  {
+   "code": "IM_DTP3",
+   "country": "ZAF",
+   "year": 2025,
+   "recomputed": 65.0,
+   "app": 65,
+   "recomputed_text": "65",
+   "app_text": "65",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "EGY",
+   "year": 2025,
+   "recomputed": 97.0,
+   "app": 97,
+   "recomputed_text": "97",
+   "app_text": "97",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "SAU",
+   "year": 2025,
+   "recomputed": 99.0,
+   "app": 99,
+   "recomputed_text": "99",
+   "app_text": "99",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "MAR",
+   "year": 2025,
+   "recomputed": 98.0,
+   "app": 98,
+   "recomputed_text": "98",
+   "app_text": "98",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "JOR",
+   "year": 2025,
+   "recomputed": 94.0,
+   "app": 94,
+   "recomputed_text": "94",
+   "app_text": "94",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "TUR",
+   "year": 2025,
+   "recomputed": 92.0,
+   "app": 92,
+   "recomputed_text": "92",
+   "app_text": "92",
+   "match": true
+  },
+  {
+   "code": "IM_MCV1",
+   "country": "ZAF",
+   "year": 2025,
+   "recomputed": 66.0,
+   "app": 66,
+   "recomputed_text": "66",
+   "app_text": "66",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "EGY",
+   "year": 2025,
+   "recomputed": 96.0,
+   "app": 96,
+   "recomputed_text": "96",
+   "app_text": "96",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "SAU",
+   "year": 2025,
+   "recomputed": 99.0,
+   "app": 99,
+   "recomputed_text": "99",
+   "app_text": "99",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "MAR",
+   "year": 2025,
+   "recomputed": 98.0,
+   "app": 98,
+   "recomputed_text": "98",
+   "app_text": "98",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "JOR",
+   "year": 2025,
+   "recomputed": 90.0,
+   "app": 90,
+   "recomputed_text": "90",
+   "app_text": "90",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "TUR",
+   "year": 2025,
+   "recomputed": 91.0,
+   "app": 91,
+   "recomputed_text": "91",
+   "app_text": "91",
+   "match": true
+  },
+  {
+   "code": "IM_MCV2",
+   "country": "ZAF",
+   "year": 2025,
+   "recomputed": 72.0,
+   "app": 72,
+   "recomputed_text": "72",
+   "app_text": "72",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 97.298243,
+   "app": 97.2982,
+   "recomputed_text": "97.3",
+   "app_text": "97.3",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 99.040782,
+   "app": 99.0408,
+   "recomputed_text": "99.0",
+   "app_text": "99.0",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 92.212027,
+   "app": 92.212,
+   "recomputed_text": "92.2",
+   "app_text": "92.2",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 99.286109,
+   "app": 99.2861,
+   "recomputed_text": "99.3",
+   "app_text": "99.3",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 95.986626,
+   "app": 95.9866,
+   "recomputed_text": "96.0",
+   "app_text": "96.0",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_W-ALB",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 90.19168,
+   "app": 90.1917,
+   "recomputed_text": "90.2",
+   "app_text": "90.2",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 97.086129,
+   "app": 97.0861,
+   "recomputed_text": "97.1",
+   "app_text": "97.1",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 97.607498,
+   "app": 97.6075,
+   "recomputed_text": "97.6",
+   "app_text": "97.6",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 87.778021,
+   "app": 87.778,
+   "recomputed_text": "87.8",
+   "app_text": "87.8",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 96.414791,
+   "app": 96.4148,
+   "recomputed_text": "96.4",
+   "app_text": "96.4",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 99.277702,
+   "app": 99.2777,
+   "recomputed_text": "99.3",
+   "app_text": "99.3",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-ALB",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 77.384521,
+   "app": 77.3845,
+   "recomputed_text": "77.4",
+   "app_text": "77.4",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 57.33581,
+   "app": 57.3358,
+   "recomputed_text": "57.3",
+   "app_text": "57.3",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 83.889897,
+   "app": 83.8899,
+   "recomputed_text": "83.9",
+   "app_text": "83.9",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "MAR",
+   "year": 2024,
+   "recomputed": 8.424071,
+   "app": 8.4241,
+   "recomputed_text": "8.4",
+   "app_text": "8.4",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "JOR",
+   "year": 2024,
+   "recomputed": 80.075573,
+   "app": 80.0756,
+   "recomputed_text": "80.1",
+   "app_text": "80.1",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "TUR",
+   "year": 2024,
+   "recomputed": 78.864359,
+   "app": 78.8644,
+   "recomputed_text": "78.9",
+   "app_text": "78.9",
+   "match": true
+  },
+  {
+   "code": "WS_PPL_S-SM",
+   "country": "ZAF",
+   "year": 2024,
+   "recomputed": 73.780637,
+   "app": 73.7806,
+   "recomputed_text": "73.8",
+   "app_text": "73.8",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 99.1,
+   "app": 99.1,
+   "recomputed_text": "99.1",
+   "app_text": "99.1",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 99.9,
+   "app": 99.9,
+   "recomputed_text": "99.9",
+   "app_text": "99.9",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "MAR",
+   "year": 2018,
+   "recomputed": 96.9,
+   "app": 96.9,
+   "recomputed_text": "96.9",
+   "app_text": "96.9",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 99.7,
+   "app": 99.7,
+   "recomputed_text": "99.7",
+   "app_text": "99.7",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 98.4,
+   "app": 98.4,
+   "recomputed_text": "98.4",
+   "app_text": "98.4",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_Y0T4_REG",
+   "country": "ZAF",
+   "year": 2017,
+   "recomputed": 88.6,
+   "app": 88.6,
+   "recomputed_text": "88.6",
+   "app_text": "88.6",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "EGY",
+   "year": 2021,
+   "recomputed": 15.8,
+   "app": 15.8,
+   "recomputed_text": "15.8",
+   "app_text": "15.8",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "SAU",
+   "year": 2024,
+   "recomputed": 3.4,
+   "app": 3.4,
+   "recomputed_text": "3.4",
+   "app_text": "3.4",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "MAR",
+   "year": 2018,
+   "recomputed": 13.7,
+   "app": 13.7,
+   "recomputed_text": "13.7",
+   "app_text": "13.7",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 9.9,
+   "app": 9.9,
+   "recomputed_text": "9.9",
+   "app_text": "9.9",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "TUR",
+   "year": 2018,
+   "recomputed": 14.7,
+   "app": 14.7,
+   "recomputed_text": "14.7",
+   "app_text": "14.7",
+   "match": true
+  },
+  {
+   "code": "PT_F_20-24_MRD_U18",
+   "country": "ZAF",
+   "year": 2016,
+   "recomputed": 3.6,
+   "app": 3.6,
+   "recomputed_text": "3.6",
+   "app_text": "3.6",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_5-17_LBR_ECON",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 8.5,
+   "app": 8.5,
+   "recomputed_text": "8.5",
+   "app_text": "8.5",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_5-17_LBR_ECON",
+   "country": "JOR",
+   "year": 2016,
+   "recomputed": 1.2,
+   "app": 1.2,
+   "recomputed_text": "1.2",
+   "app_text": "1.2",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_5-17_LBR_ECON",
+   "country": "TUR",
+   "year": 2022,
+   "recomputed": 5.6,
+   "app": 5.6,
+   "recomputed_text": "5.6",
+   "app_text": "5.6",
+   "match": true
+  },
+  {
+   "code": "PT_CHLD_5-17_LBR_ECON",
+   "country": "ZAF",
+   "year": 2019,
+   "recomputed": 7.0,
+   "app": 7,
+   "recomputed_text": "7.0",
+   "app_text": "7.0",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 43.582614,
+   "app": 43.5826,
+   "recomputed_text": "43.6",
+   "app_text": "43.6",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 9.456727,
+   "app": 9.4567,
+   "recomputed_text": "9.5",
+   "app_text": "9.5",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 11.738998,
+   "app": 11.739,
+   "recomputed_text": "11.7",
+   "app_text": "11.7",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 4.257471,
+   "app": 4.2575,
+   "recomputed_text": "4.3",
+   "app_text": "4.3",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 22.843091,
+   "app": 22.8431,
+   "recomputed_text": "22.8",
+   "app_text": "22.8",
+   "match": true
+  },
+  {
+   "code": "DM_POP_U18",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 19.711587,
+   "app": 19.7116,
+   "recomputed_text": "19.7",
+   "app_text": "19.7",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 114.535772,
+   "app": 114.5358,
+   "recomputed_text": "114.5",
+   "app_text": "114.5",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 33.264292,
+   "app": 33.2643,
+   "recomputed_text": "33.3",
+   "app_text": "33.3",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 37.712505,
+   "app": 37.7125,
+   "recomputed_text": "37.7",
+   "app_text": "37.7",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 11.439214,
+   "app": 11.4392,
+   "recomputed_text": "11.4",
+   "app_text": "11.4",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 87.270502,
+   "app": 87.2705,
+   "recomputed_text": "87.3",
+   "app_text": "87.3",
+   "match": true
+  },
+  {
+   "code": "DM_POP_TOT",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 63.212384,
+   "app": 63.2124,
+   "recomputed_text": "63.2",
+   "app_text": "63.2",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 2405.717,
+   "app": 2405.717,
+   "recomputed_text": "2,406",
+   "app_text": "2,406",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 546.038,
+   "app": 546.038,
+   "recomputed_text": "546",
+   "app_text": "546",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 629.832,
+   "app": 629.832,
+   "recomputed_text": "630",
+   "app_text": "630",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 235.776,
+   "app": 235.776,
+   "recomputed_text": "236",
+   "app_text": "236",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 1072.014,
+   "app": 1072.014,
+   "recomputed_text": "1,072",
+   "app_text": "1,072",
+   "match": true
+  },
+  {
+   "code": "DM_BRTS",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 1186.793,
+   "app": 1186.793,
+   "recomputed_text": "1,187",
+   "app_text": "1,187",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 71.6335,
+   "app": 71.6335,
+   "recomputed_text": "71.6",
+   "app_text": "71.6",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "SAU",
+   "year": 2023,
+   "recomputed": 78.7321,
+   "app": 78.7321,
+   "recomputed_text": "78.7",
+   "app_text": "78.7",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "MAR",
+   "year": 2023,
+   "recomputed": 75.3128,
+   "app": 75.3128,
+   "recomputed_text": "75.3",
+   "app_text": "75.3",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "JOR",
+   "year": 2023,
+   "recomputed": 77.8145,
+   "app": 77.8145,
+   "recomputed_text": "77.8",
+   "app_text": "77.8",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "TUR",
+   "year": 2023,
+   "recomputed": 77.1557,
+   "app": 77.1557,
+   "recomputed_text": "77.2",
+   "app_text": "77.2",
+   "match": true
+  },
+  {
+   "code": "DM_LIFE_EXP",
+   "country": "ZAF",
+   "year": 2023,
+   "recomputed": 66.1387,
+   "app": 66.1387,
+   "recomputed_text": "66.1",
+   "app_text": "66.1",
+   "match": true
+  },
+  {
+   "code": "DERIVED_U5_DEATHS",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 55.162817,
+   "app": 55.16285,
+   "recomputed_text": "55.2",
+   "app_text": "55.2",
+   "match": true
+  },
+  {
+   "code": "DERIVED_Q1_Q5",
+   "country": "EGY",
+   "year": 2024,
+   "recomputed": 2.38315,
+   "app": 2.383142,
+   "recomputed_text": "2.38",
+   "app_text": "2.38",
+   "match": true
+  },
+  {
+   "code": "DERIVED_CHILD_SHARE",
+   "country": "EGY",
+   "year": 2023,
+   "recomputed": 38.05153,
+   "app": 38.051509,
+   "recomputed_text": "38.1",
+   "app_text": "38.1",
+   "match": true
+  },
+  {
+   "code": "A59.up",
+   "country": "",
+   "year": 0,
+   "recomputed": 22.56,
+   "app": 22.56,
+   "recomputed_text": "22.6",
+   "app_text": "22.6",
+   "match": true
+  },
+  {
+   "code": "A59.mult",
+   "country": "",
+   "year": 0,
+   "recomputed": 2.1793,
+   "app": 2.1793,
+   "recomputed_text": "2.18",
+   "app_text": "2.18",
+   "match": true
+  },
+  {
+   "code": "A60.net",
+   "country": "",
+   "year": 0,
+   "recomputed": 0.4207,
+   "app": 0.4207,
+   "recomputed_text": "0.42",
+   "app_text": "0.42",
+   "match": true
+  },
+  {
+   "code": "A61.fall",
+   "country": "",
+   "year": 0,
+   "recomputed": -16.381845,
+   "app": -16.381845,
+   "recomputed_text": "-16.4",
+   "app_text": "-16.4",
+   "match": true
+  },
+  {
+   "code": "A64.gap",
+   "country": "",
+   "year": 0,
+   "recomputed": -0.212113,
+   "app": -0.2121,
+   "recomputed_text": "-0.2",
+   "app_text": "-0.2",
+   "match": true
+  },
+  {
+   "code": "A67.gap",
+   "country": "",
+   "year": 0,
+   "recomputed": 7.2,
+   "app": 7.2,
+   "recomputed_text": "7.2",
+   "app_text": "7.2",
+   "match": true
+  },
+  {
+   "code": "A69.excess",
+   "country": "",
+   "year": 0,
+   "recomputed": 57.2,
+   "app": 57.2,
+   "recomputed_text": "57.2",
+   "app_text": "57.2",
+   "match": true
+  },
+  {
+   "code": "A70.gap",
+   "country": "",
+   "year": 0,
+   "recomputed": 39.962432,
+   "app": 39.9624,
+   "recomputed_text": "40.0",
+   "app_text": "40.0",
+   "match": true
+  },
+  {
+   "code": "A72.kids",
+   "country": "",
+   "year": 0,
+   "recomputed": 24.05717,
+   "app": 24.05717,
+   "recomputed_text": "24.1",
+   "app_text": "24.1",
+   "match": true
+  },
+  {
+   "code": "A73.kids",
+   "country": "",
+   "year": 0,
+   "recomputed": 21.651453,
+   "app": 21.651453,
+   "recomputed_text": "21.7",
+   "app_text": "21.7",
+   "match": true
+  },
+  {
+   "code": "A75.med",
+   "country": "",
+   "year": 0,
+   "recomputed": 14.335306,
+   "app": 14.3353,
+   "recomputed_text": "14.3",
+   "app_text": "14.3",
+   "match": true
+  },
+  {
+   "code": "A75.gap",
+   "country": "",
+   "year": 0,
+   "recomputed": 8.038526,
+   "app": 8.0385,
+   "recomputed_text": "8.0",
+   "app_text": "8.0",
+   "match": true
+  },
+  {
+   "code": "A76.ratio",
+   "country": "",
+   "year": 0,
+   "recomputed": 5.885404,
+   "app": 5.885413,
+   "recomputed_text": "5.89",
+   "app_text": "5.89",
+   "match": true
+  },
+  {
+   "code": "A76.gap",
+   "country": "",
+   "year": 0,
+   "recomputed": 29.106784,
+   "app": 29.1068,
+   "recomputed_text": "29.1",
+   "app_text": "29.1",
+   "match": true
+  },
+  {
+   "code": "A77.sum",
+   "country": "",
+   "year": 0,
+   "recomputed": 6076.17,
+   "app": 6076.17,
+   "recomputed_text": "6,076",
+   "app_text": "6,076",
+   "match": true
+  },
+  {
+   "code": "A77.share",
+   "country": "",
+   "year": 0,
+   "recomputed": 39.592655,
+   "app": 39.592655,
+   "recomputed_text": "39.6",
+   "app_text": "39.6",
+   "match": true
+  },
+  {
+   "code": "A78.share",
+   "country": "",
+   "year": 0,
+   "recomputed": 39.05585,
+   "app": 39.055834,
+   "recomputed_text": "39.1",
+   "app_text": "39.1",
+   "match": true
+  },
+  {
+   "code": "A80.eg",
+   "country": "",
+   "year": 0,
+   "recomputed": -50.000966,
+   "app": -50.000966,
+   "recomputed_text": "-50.0",
+   "app_text": "-50.0",
+   "match": true
+  },
+  {
+   "code": "A80.med",
+   "country": "",
+   "year": 0,
+   "recomputed": -28.868793,
+   "app": -28.868793,
+   "recomputed_text": "-28.9",
+   "app_text": "-28.9",
+   "match": true
+  },
+  {
+   "code": "A81.vsLow",
+   "country": "",
+   "year": 0,
+   "recomputed": 2.302989,
+   "app": 2.302989,
+   "recomputed_text": "2.30",
+   "app_text": "2.30",
+   "match": true
+  },
+  {
+   "code": "A82.r",
+   "country": "",
+   "year": 0,
+   "recomputed": -0.718288,
+   "app": -0.718289,
+   "recomputed_text": "-0.72",
+   "app_text": "-0.72",
+   "match": true
+  },
+  {
+   "code": "A83.mmr",
+   "country": "",
+   "year": 0,
+   "recomputed": 4.82093,
+   "app": 4.82093,
+   "recomputed_text": "4.82",
+   "app_text": "4.82",
+   "match": true
+  },
+  {
+   "code": "A83.u5",
+   "country": "",
+   "year": 0,
+   "recomputed": 3.100764,
+   "app": 3.100761,
+   "recomputed_text": "3.10",
+   "app_text": "3.10",
+   "match": true
+  },
+  {
+   "code": "A84.sbr",
+   "country": "",
+   "year": 0,
+   "recomputed": 49.718712,
+   "app": 49.718407,
+   "recomputed_text": "49.7",
+   "app_text": "49.7",
+   "match": true
+  },
+  {
+   "code": "A85.deaths",
+   "country": "",
+   "year": 0,
+   "recomputed": 407.769031,
+   "app": 407.769031,
+   "recomputed_text": "408",
+   "app_text": "408",
+   "match": true
+  },
+  {
+   "code": "A86.r1",
+   "country": "",
+   "year": 0,
+   "recomputed": 0.732685,
+   "app": 0.732685,
+   "recomputed_text": "0.73",
+   "app_text": "0.73",
+   "match": true
+  },
+  {
+   "code": "A87.g1",
+   "country": "",
+   "year": 0,
+   "recomputed": 7.2,
+   "app": 7.2,
+   "recomputed_text": "7.2",
+   "app_text": "7.2",
+   "match": true
+  },
+  {
+   "code": "A88.diff",
+   "country": "",
+   "year": 0,
+   "recomputed": 862.690116,
+   "app": 862.690116,
+   "recomputed_text": "863",
+   "app_text": "863",
+   "match": true
+  },
+  {
+   "code": "A89.need",
+   "country": "",
+   "year": 0,
+   "recomputed": -10.617219,
+   "app": -10.617219,
+   "recomputed_text": "-10.62",
+   "app_text": "-10.62",
+   "match": true
+  },
+  {
+   "code": "A90.need",
+   "country": "",
+   "year": 0,
+   "recomputed": -4.209369,
+   "app": -4.209369,
+   "recomputed_text": "-4.21",
+   "app_text": "-4.21",
+   "match": true
+  },
+  {
+   "code": "A91.need",
+   "country": "",
+   "year": 0,
+   "recomputed": -5.506112,
+   "app": -5.5061,
+   "recomputed_text": "-5.51",
+   "app_text": "-5.51",
+   "match": true
+  },
+  {
+   "code": "A92.need",
+   "country": "",
+   "year": 0,
+   "recomputed": -7.2612,
+   "app": -7.2612,
+   "recomputed_text": "-7.26",
+   "app_text": "-7.26",
+   "match": true
+  },
+  {
+   "code": "A94.need",
+   "country": "",
+   "year": 0,
+   "recomputed": 0.283626,
+   "app": 0.283633,
+   "recomputed_text": "0.284",
+   "app_text": "0.284",
+   "match": true
+  },
+  {
+   "code": "A95.need",
+   "country": "",
+   "year": 0,
+   "recomputed": 1.605835,
+   "app": 1.605836,
+   "recomputed_text": "1.61",
+   "app_text": "1.61",
+   "match": true
+  },
+  {
+   "code": "A96.kids",
+   "country": "",
+   "year": 0,
+   "recomputed": 21651.453,
+   "app": 21651.453,
+   "recomputed_text": "21,651",
+   "app_text": "21,651",
+   "match": true
+  },
+  {
+   "code": "A101.day",
+   "country": "",
+   "year": 0,
+   "recomputed": 151.131006,
+   "app": 151.131097,
+   "recomputed_text": "151",
+   "app_text": "151",
+   "match": true
+  },
+  {
+   "code": "A102.diff",
+   "country": "",
+   "year": 0,
+   "recomputed": 151720.400983,
+   "app": 151720.391752,
+   "recomputed_text": "151,720",
+   "app_text": "151,720",
+   "match": true
+  },
+  {
+   "code": "A103.total",
+   "country": "",
+   "year": 0,
+   "recomputed": 3.528403,
+   "app": 3.528404,
+   "recomputed_text": "3.53",
+   "app_text": "3.53",
+   "match": true
+  },
+  {
+   "code": "A104.r0",
+   "country": "",
+   "year": 0,
+   "recomputed": 33.545213,
+   "app": 33.545224,
+   "recomputed_text": "33.5",
+   "app_text": "33.5",
+   "match": true
+  },
+  {
+   "code": "A104.r1",
+   "country": "",
+   "year": 0,
+   "recomputed": 21.004067,
+   "app": 21.004062,
+   "recomputed_text": "21.0",
+   "app_text": "21.0",
+   "match": true
+  }
+ ]
+}
